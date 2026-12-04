@@ -1,13 +1,12 @@
 {
-  "version": 5,
+  "version": 6,
   "stations": [
     {"id": "eg-cairo", "name": "إذاعة القرآن الكريم من القاهرة", "country": "مصر", "url": "https://stream.radiojar.com/8s5u5tpdtwzuv"},
     {"id": "sa-quran", "name": "إذاعة القرآن الكريم - السعودية", "country": "السعودية", "url": "https://stream.radiojar.com/0tpy1h0kxtzuv"},
     {"id": "sa-quran-2", "name": "إذاعة القرآن الكريم - السعودية (بث آخر)", "country": "السعودية", "url": "https://stream.radiojar.com/4wqre23fytzuv"},
-    {"id": "sa-sunnah", "name": "السنة النبوية من المسجد النبوي", "country": "السعودية", "url": "https://stream.radiojar.com/x0vs2vzy6k0uv"},
     {"id": "ae-sharjah", "name": "إذاعة القرآن الكريم من الشارقة", "country": "الإمارات", "url": "https://svs.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio"},
     {"id": "qa-106", "name": "إذاعة القرآن الكريم - قطر", "country": "قطر", "url": "https://live.kwikmotion.com/qmcquranradio2live/quranradio2/playlist.m3u8"},
-    {"id": "ps-nablus", "name": "إذاعة القرآن الكريم من نابلس", "country": "فلسطين", "url": "https://quran-radio.org:8899/;"},
+    {"id": "bh-106", "name": "إذاعة القرآن الكريم - البحرين", "country": "البحرين", "url": "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8"},
     {"id": "ma-rabat", "name": "إذاعة القرآن الكريم - المغرب", "country": "المغرب", "url": "https://asmaki.ma:8000/radio.mp3"},
     {"id": "r-mix", "name": "تلاوات متنوعة لمختلف القراء", "country": "تلاوات", "url": "https://backup.qurango.net/radio/mix"},
     {"id": "r-hussary", "name": "الشيخ محمود خليل الحصري", "country": "تلاوات", "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary"},
@@ -15,6 +14,19 @@
     {"id": "r-abdulbasit", "name": "الشيخ عبد الباسط عبد الصمد", "country": "تلاوات", "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad"},
     {"id": "r-maher", "name": "الشيخ ماهر المعيقلي", "country": "تلاوات", "url": "https://backup.qurango.net/radio/maher"},
     {"id": "r-afasi", "name": "الشيخ مشاري العفاسي", "country": "تلاوات", "url": "https://backup.qurango.net/radio/mishary_alafasi"},
+    {"id": "r-sudais", "name": "الشيخ عبد الرحمن السديس", "country": "تلاوات", "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes"},
+    {"id": "r-shuraim", "name": "الشيخ سعود الشريم", "country": "تلاوات", "url": "https://backup.qurango.net/radio/saud_alshuraim"},
+    {"id": "r-dosari", "name": "الشيخ ياسر الدوسري", "country": "تلاوات", "url": "https://backup.qurango.net/radio/yasser_aldosari"},
+    {"id": "r-ghamdi", "name": "الشيخ سعد الغامدي", "country": "تلاوات", "url": "https://backup.qurango.net/radio/saad_alghamdi"},
+    {"id": "r-qatami", "name": "الشيخ ناصر القطامي", "country": "تلاوات", "url": "https://backup.qurango.net/radio/nasser_alqatami"},
+    {"id": "r-ayyub", "name": "الشيخ محمد أيوب", "country": "تلاوات", "url": "https://backup.qurango.net/radio/mohammed_ayyub"},
+    {"id": "r-jaber", "name": "الشيخ علي جابر", "country": "تلاوات", "url": "https://backup.qurango.net/radio/ali_jaber"},
+    {"id": "r-ajmy", "name": "الشيخ أحمد العجمي", "country": "تلاوات", "url": "https://backup.qurango.net/radio/ahmad_alajmy"},
+    {"id": "r-abbad", "name": "الشيخ فارس عباد", "country": "تلاوات", "url": "https://backup.qurango.net/radio/fares_abbad"},
+    {"id": "r-basfar", "name": "الشيخ عبد الله بصفر", "country": "تلاوات", "url": "https://backup.qurango.net/radio/abdullah_basfer"},
+    {"id": "r-jaleel", "name": "الشيخ خالد الجليل", "country": "تلاوات", "url": "https://backup.qurango.net/radio/khalid_aljileel"},
+    {"id": "r-balilah", "name": "الشيخ بندر بليلة", "country": "تلاوات", "url": "https://backup.qurango.net/radio/bandar_balilah"},
+    {"id": "r-abkar", "name": "الشيخ إدريس أبكر", "country": "تلاوات", "url": "https://backup.qurango.net/radio/idrees_abkr"},
     {"id": "r-khashia", "name": "تلاوات خاشعة", "country": "تلاوات", "url": "https://backup.qurango.net/radio/salma"},
     {"id": "r-tarateel", "name": "تراتيل قصيرة متميزة", "country": "تلاوات", "url": "https://backup.qurango.net/radio/tarateel"},
     {"id": "s-baqarah", "name": "سورة البقرة لعدد من القراء", "country": "تلاوات", "url": "https://backup.qurango.net/radio/albaqarah"},
@@ -36,6 +48,7 @@
     {"id": "a-sabah", "name": "أذكار الصباح", "country": "أذكار ورقية", "url": "https://backup.qurango.net/radio/athkar_sabah"},
     {"id": "a-masa", "name": "أذكار المساء", "country": "أذكار ورقية", "url": "https://backup.qurango.net/radio/athkar_masa"},
     {"id": "a-roqiah", "name": "الرقية الشرعية", "country": "أذكار ورقية", "url": "https://backup.qurango.net/radio/roqiah"},
+    {"id": "a-roqiah-afasy", "name": "الرقية الشرعية - مشاري العفاسي", "country": "أذكار ورقية", "url": "https://serverkw.quran-uni.com:8028/;"},
     {"id": "a-sakeenah", "name": "آيات السكينة", "country": "أذكار ورقية", "url": "https://backup.qurango.net/radio/sakeenah"}
   ]
 }
